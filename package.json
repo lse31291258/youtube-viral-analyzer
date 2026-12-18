@@ -1,0 +1,28 @@
+{
+  "name": "youtube-viral-analyzer",
+  "version": "2.0.0",
+  "private": true,
+  "description": "키워드·최소 조회수로 YouTube 영상을 찾고, 조회수가 높은 이유를 Claude로 분석합니다.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "launch": "node scripts/start.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.352",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3"
+  }
+}

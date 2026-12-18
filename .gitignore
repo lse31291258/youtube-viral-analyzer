@@ -1,8 +1,18 @@
-*.py[cod]
-*.zip
-.DS_Store
+# 의존성 / 빌드 결과
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# yt-dlp 실행 파일 (처음 실행 시 자동 다운로드)
+bin/
+
+# 비밀 정보
 .env
 .env.*
-.venv/
-__pycache__/
-venv/
+
+# 기타
+*.zip
+.DS_Store
+npm-debug.log*
